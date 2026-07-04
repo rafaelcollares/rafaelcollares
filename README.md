@@ -12,7 +12,7 @@ Atualmente construindo o **Cassineiros**, um e-commerce de surfwear full-stack d
 - Node.js + Express
 - MySQL 8 · Docker
 - Autenticação JWT com refresh token e cookies httpOnly
-- Bcrypt · Zod · Helmet · CORS · Rate Limiting
+- Bcrypt · Zod 
 - REST API
 
 **Frontend**
